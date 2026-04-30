@@ -20,6 +20,8 @@ function Support() {
         return '/plane2.png';
       case 'insider-signal':
         return '/insidersignallogo.png';
+      case 'headwise':
+        return '/headwise.png';
       default:
         return '/plane2.png';
     }

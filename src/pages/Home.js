@@ -21,6 +21,12 @@ function Home() {
       slug: 'insider-signal',
       description: 'Track insider trading signals',
       icon: '📊'
+    },
+    {
+      name: 'Headwise',
+      slug: 'headwise',
+      description: 'Track and manage your headaches',
+      icon: '🧠'
     }
   ];
 
