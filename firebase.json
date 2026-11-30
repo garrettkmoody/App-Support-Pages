@@ -8,6 +8,10 @@
     ],
     "rewrites": [
       {
+        "source": "/food-fight-vr/privacy",
+        "destination": "/food-fight-vr/privacy.html"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
       }
